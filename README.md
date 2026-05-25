@@ -216,7 +216,7 @@ they may be extracted or changed).
     # mkdir /root/dracut-crypt-ssh-keys
     # ssh-keygen -t rsa -m PEM -f /root/dracut-crypt-ssh-keys/ssh_dracut_rsa_key
     # ssh-keygen -t ecdsa -m PEM -f /root/dracut-crypt-ssh-keys/ssh_dracut_ecdsa_key
-    # ssh-keygen -t ed25519 -m PEM -f /root/dracut-crypt-ssh-keys/ssh_dracut_ed25519_key
+    # ssh-keygen -t ed25519 -f /root/dracut-crypt-ssh-keys/ssh_dracut_ed25519_key
 
 Point to these keys in the configuration `/etc/dracut.conf.d/crypt-ssh.conf`:
 
